@@ -12,7 +12,7 @@
   "satellite_type": "MEO",
   "t_ref": "2025-09-01 14:00:00",
   "rows": 46,
-  "processed_at": "2026-12-24T23:10:52.380918+00:00",
+  "processed_at": "2026-12-25T23:08:09.807942+00:00",
   "scaler_path": "/home/runner/work/GNSS-Error-prediction/GNSS-Error-prediction/mlops/artifacts/scaler_meob.pkl",
   "csv_path": "/home/runner/work/GNSS-Error-prediction/GNSS-Error-prediction/mlops/artifacts/train_meob.csv"
 }
